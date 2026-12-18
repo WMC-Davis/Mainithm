@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)'==''">Debug</Configuration>
+    <Platform Condition="'$(Platform)'==''">AnyCPU</Platform>
+    <ProjectGuid>{B305434C-BAE7-4842-8D95-24E88E11B7A5}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Mainithm</RootNamespace>
+    <AssemblyName>Mainithm</AssemblyName>
+    <StartupObject>Mainithm.Program</StartupObject>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <FileAlignment>512</FileAlignment>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <CodePage>65001</CodePage>
+    <ApplicationIcon>launcher\Mainithm.ico</ApplicationIcon>
+    <ApplicationManifest>launcher\app.manifest</ApplicationManifest>
+    <WarningLevel>4</WarningLevel>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="launcher\Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="launcher\Dashboard.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="launcher\CabinetArt.cs" />
+    <Compile Include="launcher\Catalog.cs" />
+    <Compile Include="launcher\CatalogScan.cs" />
+    <Compile Include="launcher\Dashboard.Features.cs" />
+    <Compile Include="launcher\Dashboard.Controls.cs" />
+    <Compile Include="launcher\Dashboard.Local.cs" />
+    <Compile Include="launcher\AdminSettings.cs" />
+    <Compile Include="launcher\Dashboard.Admin.cs" />
+    <Compile Include="launcher\PeerService.cs" />
+    <Compile Include="launcher\PhoneAdmin.cs" />
+    <Compile Include="launcher\Dashboard.Layout.cs" />
+    <Compile Include="launcher\Dashboard.Theme.cs" />
+    <Compile Include="launcher\Dashboard.Scroll.cs" />
+    <Compile Include="launcher\Dashboard.Motion.cs" />
+    <Compile Include="launcher\Dashboard.Frames.cs" />
+    <Compile Include="launcher\Dashboard.Grid.cs" />
+    <Compile Include="launcher\Dashboard.Home.cs" />
+    <Compile Include="launcher\Jacket.cs" />
+    <Compile Include="launcher\Link.cs" />
+    <Compile Include="launcher\MaiAtlas.cs" />
+    <Compile Include="launcher\Package.cs" />
+    <Compile Include="launcher\PeerIndex.cs" />
+    <Compile Include="launcher\PhoneHost.cs" />
+    <Compile Include="launcher\PhoneQr.cs" />
+    <Compile Include="launcher\PhoneQueue.cs" />
+    <Compile Include="launcher\Wire.cs" />
+    <Compile Include="skins\GameFonts.cs" />
+    <Compile Include="skins\LegacyLabels.cs" />
+    <Compile Include="skins\SkinBook.cs" />
+    <Compile Include="skins\SkinPaint.cs" />
+    <Compile Include="skins\Templates.cs" />
+    <Compile Include="shared\Bridge.cs" />
+    <Compile Include="out\BuildVersion.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="launcher\Mainithm.ico" />
+    <None Include="launcher\app.manifest" />
+    <None Include="VERSION" />
+    <None Include="STUDIO.md" />
+    <None Include="README.md" />
+    <None Include="fonts\README-SC.txt" />
+    <EmbeddedResource Include="out\Mainithm.Mai.dll">
+      <WithCulture>false</WithCulture>
+      <LogicalName>Mainithm.Mai.dll</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="out\Mainithm.Chu.dll">
+      <WithCulture>false</WithCulture>
+      <LogicalName>Mainithm.Chu.dll</LogicalName>
+    </EmbeddedResource>
+    <Compile Include="skins\UiFamily.cs" />
+    <Compile Include="launcher\Diagnostics.cs" />
+    <Compile Include="launcher\Dashboard.Diagnostics.cs" />
+    <EmbeddedResource Include="fonts\Mainithm-Round.ttf"><LogicalName>Mainithm.Mainithm-Round.ttf</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="fonts\Mainithm-Round-Bold.ttf"><LogicalName>Mainithm.Mainithm-Round-Bold.ttf</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="fonts\Mainithm-Round.woff2"><LogicalName>Mainithm.Round.woff2</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="fonts\Mainithm-Round-Bold.woff2"><LogicalName>Mainithm.Round-Bold.woff2</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="fonts\OFL-Round.txt"><LogicalName>Mainithm.OFL-Round.txt</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="aliases.builtin.tsv">
+      <LogicalName>Mainithm.Aliases.tsv</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
+    <EmbeddedResource Include="songs.tsv">
+      <LogicalName>songs.tsv</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="audio.tsv">
+      <LogicalName>audio.tsv</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fonts\OFL-NotoSansSC.txt">
+      <LogicalName>Mainithm.FontNotice.txt</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fonts\Mainithm-MaiMaru-SC.ttf">
+      <LogicalName>Mainithm.Mainithm-MaiMaru-SC.ttf</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fonts\Mainithm-MaiNewRodin-SC.ttf">
+      <LogicalName>Mainithm.Mainithm-MaiNewRodin-SC.ttf</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fonts\Mainithm-ChuKaku-SC.ttf">
+      <LogicalName>Mainithm.Mainithm-ChuKaku-SC.ttf</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="web\admin.html">
+      <LogicalName>Mainithm.Admin.html</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="web\index.html">
+      <LogicalName>Mainithm.Phone.html</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

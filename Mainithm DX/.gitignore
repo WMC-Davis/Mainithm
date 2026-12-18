@@ -1,0 +1,24 @@
+# Output and IDE state
+/out/
+/release/
+/bin/
+/obj/
+/.vs/
+*.user
+*.suo
+__pycache__/
+*.pyc
+# Local assets, configuration and recordings
+/fonts/*-SC.ttf
+/aliases.tsv
+/Cabinet.dat
+/MainithmData/
+*.log
+*.bak
+*.mp4
+*.mkv
+*.zip
+*.dll
+*.exe
+.env
+.env.*
